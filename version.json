@@ -1,17 +1,20 @@
 {
-  "version": "1.0.47",
-  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.0.47/app_update_pack.zip",
-  "notes": "SH Drama Dubbing Pro v1.0.47\n- បង្ហាញសារ បងបាន Update ចំនាន់ចុងក្រោយរួចរាល់ និងបិទការ Update ម្តងទៀតពេលប្រើជំនាន់ចុងក្រោយ\n- បន្ថែមចំណុចជូនដំណឹងពណ៌ក្រហមលើប៊ូតុង Update & Sticker មនុស្សកាន់ Laptop រត់ខាងលើ Program Monitor ពេលមាន Version ថ្មី\n- បញ្ចូលជួសជុល Recap 45s + SH DRAMA ROUTER Hybrid Balanced + Restart ស្អាត",
+  "version": "1.1.0",
+  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.1.0/app_update_pack.zip",
+  "notes": "SH Drama Dubbing Pro v1.1.0\n- Titlebar Running Sticker + Full-Color Emoji + Fireworks/Snow FX (មិនប៉ះពាល់ Program Monitor)\n- កែលម្អ SH_Drama_Pro_Banner_Customizer & Titlebar Z-Order ស្អាត ១០០%\n- បញ្ចូលកំណែ Recap 45s + SH DRAMA ROUTER Hybrid Balanced + Restart ស្អាត",
   "banner": {
     "enabled": true,
     "text": "📢សួរស្តីមេៗ💥Versionថ្មីមកដល់ហើយសូមចូលUpdateផង🎉",
-    "speed": 3,
+    "speed": 3.0,
+    "font_family": "Khmer OS Fasthand",
+    "font_size": 10,
     "text_color": "#fde047",
-    "bg_color": "#071a26",
-    "border_color": "#ef4444",
+    "bg_color": "#040908",
+    "border_color": "#1e293b",
     "shirt_color": "#38bdf8",
     "laptop_color": "#e2e8f0",
-    "sticker_style": "laptop_runner",
+    "sticker_style": "hero_fly",
+    "fx_mode": "lightning",
     "sticker_image_b64": ""
   }
 }
