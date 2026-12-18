@@ -1,5 +1,17 @@
 {
-  "version": "1.0.46",
-  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.0.46/app_update_pack.zip",
-  "notes": "SH Drama Dubbing Pro v1.0.46\n- ដកប្រអប់ License Key ចេញពីផ្ទាំង Software Update ឱ្យ User អាចចុចពិនិត្យ និងអាប់ដេតបានភ្លាមៗដោយគ្មាន Key\n- បិទ Background Router Port 8000 & ការពារ Temp _MEI Lock ពេល Restart ក្រោយ Update\n- រួមបញ្ចូល Recap 45s Auto-Balance + SH DRAMA ROUTER Hybrid Balanced"
+  "version": "1.0.47",
+  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.0.47/app_update_pack.zip",
+  "notes": "SH Drama Dubbing Pro v1.0.47\n- បង្ហាញសារ បងបាន Update ចំនាន់ចុងក្រោយរួចរាល់ និងបិទការ Update ម្តងទៀតពេលប្រើជំនាន់ចុងក្រោយ\n- បន្ថែមចំណុចជូនដំណឹងពណ៌ក្រហមលើប៊ូតុង Update & Sticker មនុស្សកាន់ Laptop រត់ខាងលើ Program Monitor ពេលមាន Version ថ្មី\n- បញ្ចូលជួសជុល Recap 45s + SH DRAMA ROUTER Hybrid Balanced + Restart ស្អាត",
+  "banner": {
+    "enabled": true,
+    "text": "📢សួរស្តីមេៗ💥Versionថ្មីមកដល់ហើយសូមចូលUpdateផង🎉",
+    "speed": 3,
+    "text_color": "#fde047",
+    "bg_color": "#071a26",
+    "border_color": "#ef4444",
+    "shirt_color": "#38bdf8",
+    "laptop_color": "#e2e8f0",
+    "sticker_style": "laptop_runner",
+    "sticker_image_b64": ""
+  }
 }
