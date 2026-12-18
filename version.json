@@ -1,5 +1,5 @@
 {
-  "version": "1.0.45",
-  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.0.45/app_update_pack.zip",
-  "notes": "SH Drama Dubbing Pro v1.0.45\n- ជួសជុល Error Failed to start embedded python interpreter និង _MEI Temp Lock ពេល Restart ក្រោយ OTA Update\n- រួមបញ្ចូលការជួសជុល Recap 45s (Auto-Balance) & បំបាត់ចន្លោះស្ងាត់ក្បាលដំបូង\n- រួមបញ្ចូល SH DRAMA ROUTER (Least-Used Balanced Hybrid API Key + Gmail Cookie)"
+  "version": "1.0.46",
+  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.0.46/app_update_pack.zip",
+  "notes": "SH Drama Dubbing Pro v1.0.46\n- ដកប្រអប់ License Key ចេញពីផ្ទាំង Software Update ឱ្យ User អាចចុចពិនិត្យ និងអាប់ដេតបានភ្លាមៗដោយគ្មាន Key\n- បិទ Background Router Port 8000 & ការពារ Temp _MEI Lock ពេល Restart ក្រោយ Update\n- រួមបញ្ចូល Recap 45s Auto-Balance + SH DRAMA ROUTER Hybrid Balanced"
 }
