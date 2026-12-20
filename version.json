@@ -1,7 +1,7 @@
 {
-  "version": "1.1.2",
-  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.1.2/app_update_pack.zip",
-  "notes": "SH Drama Dubbing Pro v1.1.2\n- ស៊ុមជុំវិញថ្មីស្ទាយ Arctic Ice-Cyan Soft Blur (#22D3EE) ជាមួយពន្លឺ Blur ព្រាលៗក្រោយកាតស្អាតទាន់សម័យ\n- Titlebar Running Sticker + Full-Color Emoji + Effect ស្មើទទឹង Program Monitor\n- បញ្ចូលកំណែ Recap 45s + SH DRAMA ROUTER Hybrid Balanced + Auto Updater ស្អាត",
+  "version": "1.1.3",
+  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.1.3/app_update_pack.zip",
+  "notes": "SH Drama Dubbing Pro v1.1.3\n- ប្រព័ន្ធជូនដំណឹង GitHub OTA លឿនទាន់ចិត្ត (~15 វិនាទី ដោយកាត់ Cache ស្វ័យប្រវត្តិ)\n- ស៊ុមជុំវិញថ្មីស្ទាយ Arctic Ice-Cyan Soft Blur (#22D3EE) ជាមួយពន្លឺ Blur ព្រាលៗក្រោយកាត\n- Titlebar Running Sticker + Full-Color Emoji + Effect ស្មើទទឹង Program Monitor\n- បញ្ចូលកំណែ Recap 45s + SH DRAMA ROUTER Hybrid Balanced + Auto Updater ស្អាត",
   "banner": {
     "enabled": true,
     "text": "📢សួរស្តីមេៗ💥Versionថ្មីមកដល់ហើយសូមចូលUpdateផង🎉",
