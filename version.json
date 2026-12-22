@@ -1,7 +1,7 @@
 {
-  "version": "1.1.6",
-  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.1.6/app_update_pack.zip",
-  "notes": "SH Drama Dubbing Pro v1.1.6\n- ស្ដារម៉ាស៊ីនតភ្ជាប់វីដេអូ និងស៊ុមដើម Cyber Toxic Lime ស្អាតដូចជំនាន់ v1.1.4 វិញ ១០០%\n- ប្រព័ន្ធជូនដំណឹង GitHub OTA លឿនទាន់ចិត្ត (~15 វិនាទី ដោយកាត់ Cache ស្វ័យប្រវត្តិ)\n- Titlebar Running Sticker + Full-Color Emoji + Effect ស្មើទទឹង Program Monitor\n- បញ្ចូលកំណែ Recap 45s + SH DRAMA ROUTER Hybrid Balanced + Auto Updater ស្អាត",
+  "version": "1.1.7",
+  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.1.7/app_update_pack.zip",
+  "notes": "SH Drama Dubbing Pro v1.1.7\n- ជួសជុលបញ្ហា SSL: CERTIFICATE_VERIFY_FAILED ពេលចុច Update លើ Windows (ប្រើ certifi + Fallback ស្វ័យប្រវត្តិ)\n- ម៉ាស៊ីនតភ្ជាប់វីដេអូ និងស៊ុមដើម Cyber Toxic Lime ស្អាត និងស្ថេរភាពខ្ពស់\n- ប្រព័ន្ធជូនដំណឹង GitHub OTA លឿនទាន់ចិត្ត (~15 វិនាទី ដោយកាត់ Cache ស្វ័យប្រវត្តិ)\n- Titlebar Running Sticker + Full-Color Emoji + Effect ស្មើទទឹង Program Monitor",
   "banner": {
     "enabled": true,
     "text": "📢សួរស្តីមេៗ💥Versionថ្មីមកដល់ហើយសូមចូលUpdateផង🎉",
