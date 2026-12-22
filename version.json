@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.2.0/app_update_pack.zip",
-  "notes": "SH Drama Dubbing Pro v1.2.0\n- បន្ថែមប៊ូតុងបិទ/បើកតាមវីដេអូ Ads នីមួយៗ (ដូច Banners) ក្នុង Sponsor Studio\n- បន្ថែមប្រអប់ចាក់មើលវីដេអូ Ads ផ្ទាល់ (Inline Preview + Audio) & ចុចជ្រើសបានពេញជួរ\n- រក្សាទុក Auto-Retry + Auto-Merge (រួមទាំងអស់ជា ១) & Chrome Auto-Login API Key",
+  "version": "1.2.1",
+  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.2.1/app_update_pack.zip",
+  "notes": "SH Drama Dubbing Pro v1.2.1\n- កែបញ្ហាចុច «បញ្ឈប់» ហើយប៊ូតុងទាំងអស់ជាប់ disabled៖ ដោះសោរ UI ភ្លាមៗ និងបិទ Executor futures ដោយមិនរង់ចាំ thread គាំង\n- បន្ថែម run_id guard ការពារ thread ចាស់កុំឱ្យប៉ះពាល់ Batch ថ្មី & បញ្ជូន cancel_fn ទៅដំណាក់កាលទី ៣\n- ជួសជុល _stage3_dub_and_mux_video ឱ្យពេញលេញឡើងវិញ",
   "banner": {
     "enabled": true,
     "text": "📢សួរស្តីមេៗ💥Versionថ្មីមកដល់ហើយសូមចូលUpdateផង🎉",
