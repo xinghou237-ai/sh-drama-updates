@@ -1,7 +1,7 @@
 {
-  "version": "1.1.9",
-  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.1.9/app_update_pack.zip",
-  "notes": "SH Drama Dubbing Pro v1.1.9\n- បន្ថែម Auto-Retry ស្វ័យប្រវត្តិ (រហូតដល់ 2 ជុំ) សម្រាប់ភាគដែលបរាជ័យក្នុង Batch ដោយមិនបាច់ចុច Retry ដោយដៃ\n- ក្រោយ Auto-Retry រួចរាល់ ភាគទាំងអស់នឹងរួមចូលគ្នាតាមលំដាប់ដើមចេញជាវីដេអូតែ ១ (រួមទាំងអស់ជា ១) ស្វ័យប្រវត្តិ\n- រក្សាទុក Login Gmail យក Gemini API Key (Auto) តាម Chrome + SSL Update Fix + GitHub OTA រហ័ស",
+  "version": "1.2.0",
+  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.2.0/app_update_pack.zip",
+  "notes": "SH Drama Dubbing Pro v1.2.0\n- បន្ថែមប៊ូតុងបិទ/បើកតាមវីដេអូ Ads នីមួយៗ (ដូច Banners) ក្នុង Sponsor Studio\n- បន្ថែមប្រអប់ចាក់មើលវីដេអូ Ads ផ្ទាល់ (Inline Preview + Audio) & ចុចជ្រើសបានពេញជួរ\n- រក្សាទុក Auto-Retry + Auto-Merge (រួមទាំងអស់ជា ១) & Chrome Auto-Login API Key",
   "banner": {
     "enabled": true,
     "text": "📢សួរស្តីមេៗ💥Versionថ្មីមកដល់ហើយសូមចូលUpdateផង🎉",
