@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.2.1/app_update_pack.zip",
-  "notes": "SH Drama Dubbing Pro v1.2.1\n- កែបញ្ហាចុច «បញ្ឈប់» ហើយប៊ូតុងទាំងអស់ជាប់ disabled៖ ដោះសោរ UI ភ្លាមៗ និងបិទ Executor futures ដោយមិនរង់ចាំ thread គាំង\n- បន្ថែម run_id guard ការពារ thread ចាស់កុំឱ្យប៉ះពាល់ Batch ថ្មី & បញ្ជូន cancel_fn ទៅដំណាក់កាលទី ៣\n- ជួសជុល _stage3_dub_and_mux_video ឱ្យពេញលេញឡើងវិញ",
+  "version": "1.2.2",
+  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.2.2/app_update_pack.zip",
+  "notes": "SH Drama Dubbing Pro v1.2.2\n- កែបញ្ហា Retry ក្នុង Merge Mode កុំឱ្យចេញដាច់ភាគតែឯង៖ រក្សាទុក mode ដើម & តភ្ជាប់រួមទាំងអស់ជា ១ វីដេអូឡើងវិញស្វ័យប្រវត្តិ\n- លាក់ប៊ូតុង Manual Retry ពេល Batch កំពុងរត់ ការពារ Thread បុកគ្នា & បង្ហាញ 🔄 រង់ចាំ Auto-Retry\n- ពង្រឹង Auto-Retry ឡើងដល់ 3 ជុំ (reuse_srt fallback + thread-safe) & បង្ហាញ 100% តែពេល Merge រួចរាល់",
   "banner": {
     "enabled": true,
     "text": "📢សួរស្តីមេៗ💥Versionថ្មីមកដល់ហើយសូមចូលUpdateផង🎉",
