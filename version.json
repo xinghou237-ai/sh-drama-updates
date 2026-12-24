@@ -1,7 +1,7 @@
 {
-  "version": "1.2.2",
-  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.2.2/app_update_pack.zip",
-  "notes": "SH Drama Dubbing Pro v1.2.2\n- កែបញ្ហា Retry ភាគណាមួយចេញដាច់តែឯងពេលប្រើ «រួមទាំងអស់ជា ១» (ឥឡូវរួមចូលគ្នាជា ១ វីដេអូដដែល)\n- លាក់ប៊ូតុង Manual Retry ពេល Batch កំពុងរត់ ហើយពង្រឹង Auto-Retry ដល់ 3 ជុំ + បន្ត Merge ស្វ័យប្រវត្តិ\n- កែ Progress Bar មិនឱ្យឡើង 100% មុន Auto-Retry & Merge រួចរាល់ និងរក្សាទុក Temp សម្រាប់ Re-merge ឡើងវិញ",
+  "version": "1.2.3",
+  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.2.3/app_update_pack.zip",
+  "notes": "SH Drama Dubbing Pro v1.2.3\n- កែបញ្ហាគាំងរាប់ម៉ោងនៅ 35/36 (89%)៖ បន្ថែម Stall Watchdog លើ Batch Loop ដើម្បីបោះបង់ភាគគាំង >240s រុញចូល Auto-Retry & Merge ស្វ័យប្រវត្តិ\n- បន្ថែម FFmpeg I/O Watchdog (Kill បើស្ងាត់ >180s) & ffprobe timeout=20 ការពារ deadlock\n- បង្ហាញឈ្មោះភាគ និងជំហានដែលកំពុងរង់ចាំលើ Status Bar ពេលនៅសល់ <= 3 ភាគ",
   "banner": {
     "enabled": true,
     "text": "📢សួរស្តីមេៗ💥Versionថ្មីមកដល់ហើយសូមចូលUpdateផង🎉",
