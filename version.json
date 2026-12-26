@@ -1,7 +1,7 @@
 {
-  "version": "1.2.3",
-  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.2.3/app_update_pack.zip",
-  "notes": "SH Drama Dubbing Pro v1.2.3\n- កែបញ្ហាគាំងរាប់ម៉ោងនៅ 35/36 (89%)៖ បន្ថែម Stall Watchdog លើ Batch Loop ដើម្បីបោះបង់ភាគគាំង >240s រុញចូល Auto-Retry & Merge ស្វ័យប្រវត្តិ\n- បន្ថែម FFmpeg I/O Watchdog (Kill បើស្ងាត់ >180s) & ffprobe timeout=20 ការពារ deadlock\n- បង្ហាញឈ្មោះភាគ និងជំហានដែលកំពុងរង់ចាំលើ Status Bar ពេលនៅសល់ <= 3 ភាគ",
+  "version": "1.2.4",
+  "download_url": "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/v1.2.4/app_update_pack.zip",
+  "notes": "SH Drama Dubbing Pro v1.2.4\n- បញ្ចូលផ្ទាំង Multi-Tab SH Voice Tool ដើម (រត់ចេញដាច់ពីគ្នាច្រើន Tab ព្រមគ្នា និង Single-Pass រួមទាំងអស់ជា ១ ភាគ)\n- បង្កើនល្បឿន Concat វីដេអូ 5–25 ភាគលើ GPU (CUDA Decode + Parallel Split) និងកែបញ្ហា Freeze ចុងភាគ/បាត់សំឡេងពេលបង្កើនល្បឿន (1.15x)\n- កែបញ្ហា Translate គាំង 95% និងបង្កើនភាពច្បាស់រលូនរបស់សំឡេង (Lip-Sync, Emotion, Series Glossary & ?/! Edge TTS Fix)",
   "banner": {
     "enabled": true,
     "text": "📢សួរស្តីមេៗ💥Versionថ្មីមកដល់ហើយសូមចូលUpdateផង🎉",
