@@ -1,6 +1,6 @@
 {
-    "download_url":  "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/voicer-v2.2.3/voicer_update_pack.zip",
-    "version":  "2.2.3",
-    "tag":  "voicer-v2.2.3",
-    "notes":  "Fix EXE FFmpeg/stdout performance, Auto-Punctuation + Auto-Split 100%, and zero-rate-limit releases.atom updater"
+    "download_url":  "https://github.com/xinghou237-ai/sh-drama-updates/releases/download/voicer-v2.2.4/voicer_update_pack.zip",
+    "version":  "2.2.4",
+    "tag":  "voicer-v2.2.4",
+    "notes":  "បង្កើនល្បឿន EXE ជិត ៤ ដង (In-Memory MP3 C-decode, Parallel Lip-Sync atempo, Fast First-Pass Retry, និង zero-rate-limit updater)"
 }
